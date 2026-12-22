@@ -7,10 +7,10 @@ Kevin's personal Shadowrocket config: ACL4SSR rule sets + personal fixes, tuned 
 Shadowrocket → Config → + → paste:
 
 ```
-https://raw.githubusercontent.com/XMarswalker/shadowrocket-config/main/shadowrocket-kevin.conf
+https://cdn.jsdelivr.net/gh/XMarswalker/shadowrocket-config@main/shadowrocket-kevin.conf
 ```
 
-The config auto-updates from this repo (`update-url`). It contains **no node and no subscription** — add your own proxy separately, then use Global Routing = Config.
+The config auto-updates from this repo (`update-url`, via the jsDelivr mirror because raw.githubusercontent.com is unreliable from China; mirror cache can lag up to ~12 hours). It contains **no node and no subscription** — add your own proxy separately, then use Global Routing = Config.
 
 ## What is different from stock ACL4SSR
 
